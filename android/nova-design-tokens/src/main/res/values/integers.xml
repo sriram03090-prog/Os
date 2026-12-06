@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Animation Duration Tokens (ms) -->
+    <integer name="nova_motion_fast">140</integer>
+    <integer name="nova_motion_medium">220</integer>
+    <integer name="nova_motion_emphasized">280</integer>
+
+    <!-- Default Grid Metrics -->
+    <integer name="nova_grid_columns_compact">4</integer>
+    <integer name="nova_grid_columns_expanded">6</integer>
+</resources>

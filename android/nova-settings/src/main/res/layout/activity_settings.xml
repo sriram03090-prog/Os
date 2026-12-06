@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/settingsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nova_canvas"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/nova_space_lg">
+
+        <!-- Upper Viewing Zone -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/nova_space_sm"
+            android:paddingTop="@dimen/nova_space_xl"
+            android:paddingBottom="@dimen/nova_space_lg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textAppearance="@style/TextAppearance.Nova.HeadlineLarge" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_xs"
+                android:text="@string/settings_subtitle"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+        </LinearLayout>
+
+        <!-- Transparent Companion Disclosure -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/nova_space_lg"
+            android:background="@drawable/bg_nova_surface_elevated"
+            android:padding="@dimen/nova_space_md"
+            android:text="@string/companion_disclosure"
+            android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+        <!-- Appearance & Display Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/nova_space_lg"
+            android:background="@drawable/bg_nova_card"
+            android:orientation="vertical"
+            android:padding="@dimen/nova_space_lg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/nova_space_md"
+                android:text="@string/section_appearance"
+                android:textAppearance="@style/TextAppearance.Nova.TitleMedium" />
+
+            <LinearLayout
+                android:id="@+id/themeSelectorRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/nova_touch_min"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/nova_space_sm">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/theme_row_title"
+                    android:textAppearance="@style/TextAppearance.Nova.BodyLarge" />
+
+                <TextView
+                    android:id="@+id/themeValueText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Nova.BodyMedium"
+                    android:textColor="@color/nova_accent" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/displaySettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:text="@string/display_shortcut_label" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/wallpaperSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:text="@string/wallpaper_shortcut_label" />
+        </LinearLayout>
+
+        <!-- Connectivity & Sound Shortcuts Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/nova_space_lg"
+            android:background="@drawable/bg_nova_card"
+            android:orientation="vertical"
+            android:padding="@dimen/nova_space_lg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/nova_space_md"
+                android:text="@string/section_connectivity_sound"
+                android:textAppearance="@style/TextAppearance.Nova.TitleMedium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/wifiSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/wifi_shortcut_label" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bluetoothSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:text="@string/bluetooth_shortcut_label" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/airplaneSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:text="@string/airplane_shortcut_label" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/soundSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:text="@string/sound_shortcut_label" />
+        </LinearLayout>
+
+        <!-- Storage Summary Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/nova_space_lg"
+            android:background="@drawable/bg_nova_card"
+            android:orientation="vertical"
+            android:padding="@dimen/nova_space_lg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/section_storage"
+                    android:textAppearance="@style/TextAppearance.Nova.TitleMedium" />
+
+                <TextView
+                    android:id="@+id/storagePercentText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Nova.LabelMedium"
+                    android:textColor="@color/nova_accent" />
+            </LinearLayout>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/storageProgressBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_md"
+                android:max="100"
+                app:indicatorColor="@color/nova_accent"
+                app:trackColor="@color/nova_surface_elevated"
+                app:trackCornerRadius="6dp"
+                app:trackThickness="8dp" />
+
+            <TextView
+                android:id="@+id/storageSummaryText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_sm"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/storageSettingsButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_md"
+                android:text="@string/storage_shortcut_label" />
+        </LinearLayout>
+
+        <!-- About NOVA OS Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_nova_card"
+            android:orientation="vertical"
+            android:padding="@dimen/nova_space_lg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/nova_space_sm"
+                android:text="@string/section_about"
+                android:textAppearance="@style/TextAppearance.Nova.TitleMedium" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/about_nova_version_label"
+                android:textAppearance="@style/TextAppearance.Nova.LabelMedium" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/nova_space_sm"
+                android:text="@string/about_nova_version_value"
+                android:textAppearance="@style/TextAppearance.Nova.BodyLarge" />
+
+            <TextView
+                android:id="@+id/androidVersionText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+            <TextView
+                android:id="@+id/deviceModelText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_xs"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/deviceInfoButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_md"
+                android:text="@string/device_info_shortcut_label" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

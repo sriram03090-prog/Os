@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/launcherRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nova_canvas"
+    android:orientation="vertical">
+
+    <!-- Upper Viewing Zone: Calm Glanceable Clock, Date & Style Trigger -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/nova_space_xl"
+        android:paddingTop="@dimen/nova_space_xl"
+        android:paddingBottom="@dimen/nova_space_md">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextClock
+                android:id="@+id/clockTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:format12Hour="h:mm"
+                android:format24Hour="HH:mm"
+                android:textAppearance="@style/TextAppearance.Nova.DisplayLarge" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/customizeButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/customize_launcher_cd"
+                android:text="@string/customize_button_label" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nova_space_xs"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextClock
+                android:id="@+id/clockDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:format12Hour="EEEE, MMMM d"
+                android:format24Hour="EEEE, MMMM d"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+            <TextView
+                android:id="@+id/appsCountLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Nova.LabelMedium" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Middle Content Zone: Grouped NOVA App Grid Surface -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/nova_space_lg"
+        android:layout_weight="1"
+        android:background="@drawable/bg_nova_card"
+        android:padding="@dimen/nova_space_md">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/appsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingVertical="@dimen/nova_space_xs" />
+
+        <LinearLayout
+            android:id="@+id/emptyStateContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nova_space_lg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/emptyStateText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/empty_apps_message"
+                android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/retryButton"
+                style="@style/Widget.Nova.Button.Tonal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nova_space_md"
+                android:text="@string/retry_label"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Persistent Favorite Dock Surface (Thumb-Reachable) -->
+    <LinearLayout
+        android:id="@+id/dockContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/nova_space_lg"
+        android:layout_marginTop="@dimen/nova_space_md"
+        android:background="@drawable/bg_nova_card"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/nova_space_md"
+        android:paddingVertical="@dimen/nova_space_sm">
+
+        <TextView
+            android:id="@+id/dockTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/nova_space_xs"
+            android:text="@string/dock_title"
+            android:textAppearance="@style/TextAppearance.Nova.LabelMedium" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/dockRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never" />
+
+        <TextView
+            android:id="@+id/dockEmptyHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:padding="@dimen/nova_space_sm"
+            android:text="@string/dock_empty_hint"
+            android:textAppearance="@style/TextAppearance.Nova.BodyMedium" />
+    </LinearLayout>
+
+    <!-- Lower Interaction Zone: Thumb-Reachable Search Bar & Settings Trigger -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/nova_space_lg"
+        android:paddingTop="@dimen/nova_space_md"
+        android:paddingBottom="@dimen/nova_space_lg">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:boxBackgroundColor="@color/nova_surface"
+            app:boxCornerRadiusBottomEnd="@dimen/nova_radius_lg"
+            app:boxCornerRadiusBottomStart="@dimen/nova_radius_lg"
+            app:boxCornerRadiusTopEnd="@dimen/nova_radius_lg"
+            app:boxCornerRadiusTopStart="@dimen/nova_radius_lg"
+            app:boxStrokeColor="@color/nova_outline"
+            app:endIconContentDescription="@string/clear_search_cd"
+            app:endIconMode="clear_text"
+            app:hintEnabled="false">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/searchEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/search_apps_hint"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:minHeight="@dimen/nova_touch_min"
+                android:textColor="@color/nova_ink_primary"
+                android:textColorHint="@color/nova_ink_secondary"
+                android:textSize="15sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/settingsButton"
+            style="@style/Widget.Nova.Button.Tonal"
+            android:layout_width="wrap_content"
+            android:layout_height="52dp"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/open_settings_cd"
+            android:minWidth="52dp"
+            android:text="@string/settings_button_label" />
+    </LinearLayout>
+
+</LinearLayout>

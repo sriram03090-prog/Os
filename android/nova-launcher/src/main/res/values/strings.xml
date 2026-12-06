@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA Launcher</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="open_settings_cd">Open Settings</string>
+    <string name="customize_button_label">Style</string>
+    <string name="customize_launcher_cd">Customize launcher theme and icon shape</string>
+    <string name="empty_apps_message">No matching applications found.</string>
+    <string name="empty_installed_apps_message">No launchable applications available.</string>
+    <string name="apps_load_error">Could not read installed apps. Tap Retry to refresh.</string>
+    <string name="retry_label">Retry</string>
+    <string name="launch_app_error">Unable to launch application.</string>
+    <string name="apps_count_format">%1$d apps</string>
+    <string name="settings_button_label">Settings</string>
+    <string name="dock_title">Favorites Dock</string>
+    <string name="dock_empty_hint">Long-press any app to pin up to 4 favorites</string>
+    <string name="dock_pinned_toast">Pinned %1$s to Favorites Dock</string>
+    <string name="dock_unpinned_toast">Removed %1$s from Favorites Dock</string>
+    <string name="dock_full_toast">Favorites Dock is full (max 4 apps). Long-press a docked app to unpin it.</string>
+    <string name="app_tile_pinned_cd">%1$s, pinned to dock. Double tap to open, long press to unpin.</string>
+    <string name="app_tile_unpinned_cd">%1$s. Double tap to open, long press to pin to dock.</string>
+    <string name="customize_dialog_title">NOVA Launcher Appearance</string>
+    <string name="choose_theme_option">Theme: %1$s</string>
+    <string name="choose_icon_shape_option">Icon shape: %1$s</string>
+    <string name="theme_dialog_title">Choose Theme</string>
+    <string name="icon_shape_dialog_title">Choose Icon Shape</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="shape_squircle">Squircle</string>
+    <string name="shape_circle">Circle</string>
+    <string name="shape_rounded">Rounded square</string>
+    <string name="close_label">Close</string>
+</resources>

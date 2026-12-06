@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NOVA Dark Theme Core Surfaces & Ink -->
+    <color name="nova_canvas">#0B0F17</color>
+    <color name="nova_surface">#141A26</color>
+    <color name="nova_surface_elevated">#1C2434</color>
+    <color name="nova_outline">#263145</color>
+    <color name="nova_ink_primary">#F1F5F9</color>
+    <color name="nova_ink_secondary">#94A3B8</color>
+    <color name="nova_ink_disabled">#475569</color>
+
+    <!-- NOVA Accents (Dark Mode Optical Compensation) -->
+    <color name="nova_accent">#3B82F6</color>
+    <color name="nova_on_accent">#FFFFFF</color>
+    <color name="nova_accent_container">#1E3A8A</color>
+    <color name="nova_on_accent_container">#DBEAFE</color>
+
+    <color name="nova_accent_emerald">#10B981</color>
+    <color name="nova_accent_ochre">#F59E0B</color>
+    <color name="nova_accent_crimson">#FB7185</color>
+    <color name="nova_accent_indigo">#818CF8</color>
+
+    <!-- Semantic Status -->
+    <color name="nova_status_success">#34D399</color>
+    <color name="nova_status_warning">#FBBF24</color>
+    <color name="nova_status_error">#F87171</color>
+</resources>

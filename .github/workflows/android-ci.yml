@@ -1,0 +1,71 @@
+name: Android Native CI
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'android/**'
+      - '.github/workflows/android-ci.yml'
+  pull_request:
+    paths:
+      - 'android/**'
+      - '.github/workflows/android-ci.yml'
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platforms;android-35 build-tools;35.0.0'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Run unit tests (all modules)
+        run: gradle testDebugUnitTest --stacktrace
+
+      - name: Run Android Lint (all modules)
+        run: gradle lintDebug --stacktrace
+
+      - name: Assemble debug APKs and library
+        run: gradle assembleDebug --stacktrace
+
+      - name: Upload debug APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: nova-android-debug-apks
+          path: |
+            android/nova-launcher/build/outputs/apk/debug/*.apk
+            android/nova-settings/build/outputs/apk/debug/*.apk
+            android/nova-calculator/build/outputs/apk/debug/*.apk
+            android/nova-files/build/outputs/apk/debug/*.apk
+          retention-days: 14
+
+      - name: Upload unit test and lint reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nova-android-reports
+          path: |
+            android/*/build/reports/tests/testDebugUnitTest/**
+            android/*/build/reports/lint-results-debug.html
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA Settings</string>
+    <string name="settings_subtitle">Companion preferences and Android system shortcuts</string>
+    <string name="companion_disclosure">Protected system controls (Wi-Fi, Bluetooth, Display brightness, Airplane mode) open your device\'s official Android Settings screens.</string>
+    <string name="section_appearance">Appearance &amp; Display</string>
+    <string name="theme_row_title">NOVA App Theme</string>
+    <string name="theme_dialog_title">Select NOVA Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="display_shortcut_label">Android Display Settings</string>
+    <string name="wallpaper_shortcut_label">Choose Wallpaper</string>
+    <string name="section_connectivity_sound">Network &amp; Sound Shortcuts</string>
+    <string name="wifi_shortcut_label">Wi-Fi Settings</string>
+    <string name="bluetooth_shortcut_label">Bluetooth Settings</string>
+    <string name="airplane_shortcut_label">Airplane Mode Settings</string>
+    <string name="sound_shortcut_label">Sound &amp; Vibration</string>
+    <string name="section_storage">Device Storage</string>
+    <string name="storage_summary_format">%1$s used of %2$s (%3$s free)</string>
+    <string name="storage_percent_format">%1$d%% used</string>
+    <string name="storage_unavailable">Storage details unavailable on this device.</string>
+    <string name="storage_shortcut_label">Open System Storage Settings</string>
+    <string name="section_about">About NOVA OS</string>
+    <string name="about_nova_version_label">NOVA Companion Suite</string>
+    <string name="about_nova_version_value">NOVA OS 1.1 (Native Alpha 0.1.0)</string>
+    <string name="about_android_version_format">Android %1$s (API %2$d)</string>
+    <string name="about_device_model_format">Device: %1$s %2$s</string>
+    <string name="device_info_shortcut_label">Android About Phone</string>
+    <string name="intent_unavailable_error">This Android Settings screen is not available on this device.</string>
+    <string name="close_label">Close</string>
+</resources>

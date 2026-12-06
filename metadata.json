@@ -1,0 +1,6 @@
+{
+  "name": "NOVA OS 1.0",
+  "description": "An original, multi-device Android-compatible mobile operating system PWA prototype designed for a clean, efficient workspace experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

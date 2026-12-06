@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!--
+      NOVA Launcher is a standard Home launcher that must enumerate installed
+      CATEGORY_LAUNCHER apps via PackageManager on Android 11+.
+      Keep QueryAllPackagesPermission visible as a warning rather than failing CI.
+    -->
+    <issue id="QueryAllPackagesPermission" severity="warning" />
+</lint>

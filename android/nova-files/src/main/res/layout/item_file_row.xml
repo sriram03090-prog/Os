@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="64dp"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/nova_space_md"
+    android:paddingVertical="@dimen/nova_space_sm">
+
+    <TextView
+        android:id="@+id/typeBadge"
+        android:layout_width="56dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_nova_surface_elevated"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.Nova.LabelMedium"
+        android:textColor="@color/nova_accent" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nova_space_md"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/fileNameText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="middle"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Nova.BodyLarge" />
+
+        <TextView
+            android:id="@+id/fileMetaText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Nova.LabelMedium" />
+    </LinearLayout>
+
+</LinearLayout>

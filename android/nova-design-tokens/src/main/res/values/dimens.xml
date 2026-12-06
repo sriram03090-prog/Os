@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing Scale -->
+    <dimen name="nova_space_xs">4dp</dimen>
+    <dimen name="nova_space_sm">8dp</dimen>
+    <dimen name="nova_space_md">12dp</dimen>
+    <dimen name="nova_space_lg">16dp</dimen>
+    <dimen name="nova_space_xl">24dp</dimen>
+    <dimen name="nova_space_xxl">32dp</dimen>
+
+    <!-- Corner Radius Tokens -->
+    <dimen name="nova_radius_sm">12dp</dimen>
+    <dimen name="nova_radius_md">16dp</dimen>
+    <dimen name="nova_radius_lg">20dp</dimen>
+    <dimen name="nova_radius_card">24dp</dimen>
+    <dimen name="nova_radius_sheet">28dp</dimen>
+    <dimen name="nova_radius_pill">999dp</dimen>
+
+    <!-- Elevation Tokens -->
+    <dimen name="nova_elevation_none">0dp</dimen>
+    <dimen name="nova_elevation_card">1dp</dimen>
+    <dimen name="nova_elevation_sheet">6dp</dimen>
+
+    <!-- Ergonomics & Touch Targets -->
+    <dimen name="nova_touch_min">48dp</dimen>
+    <dimen name="nova_icon_launcher">52dp</dimen>
+    <dimen name="nova_icon_action">24dp</dimen>
+    <dimen name="nova_outline_stroke">1dp</dimen>
+</resources>

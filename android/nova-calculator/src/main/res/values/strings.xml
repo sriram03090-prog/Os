@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA Calculator</string>
+    <string name="history_button_label">History</string>
+    <string name="history_button_cd">Open calculation history</string>
+    <string name="history_dialog_title">Calculation History</string>
+    <string name="history_empty_message">No calculations yet.</string>
+    <string name="history_clear_label">Clear History</string>
+    <string name="history_cleared_toast">Calculation history cleared</string>
+    <string name="close_label">Close</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_operation">Invalid calculation</string>
+
+    <string name="key_clear">C</string>
+    <string name="key_clear_cd">Clear all</string>
+    <string name="key_delete">⌫</string>
+    <string name="key_delete_cd">Delete last digit</string>
+    <string name="key_percent">%</string>
+    <string name="key_percent_cd">Percent</string>
+    <string name="key_divide">÷</string>
+    <string name="key_divide_cd">Divide</string>
+    <string name="key_multiply">×</string>
+    <string name="key_multiply_cd">Multiply</string>
+    <string name="key_subtract">−</string>
+    <string name="key_subtract_cd">Subtract</string>
+    <string name="key_add">+</string>
+    <string name="key_add_cd">Add</string>
+    <string name="key_equals">=</string>
+    <string name="key_equals_cd">Equals</string>
+    <string name="key_sign">±</string>
+    <string name="key_sign_cd">Toggle positive or negative sign</string>
+    <string name="key_decimal">.</string>
+    <string name="key_decimal_cd">Decimal point</string>
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_5">5</string>
+    <string name="key_6">6</string>
+    <string name="key_7">7</string>
+    <string name="key_8">8</string>
+    <string name="key_9">9</string>
+</resources>
